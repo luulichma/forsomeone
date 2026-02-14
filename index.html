@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💝 Gửi Hải Yến — Happy Valentine's Day 💝</title>
+    <meta name="description" content="Một trang web đặc biệt dành riêng cho Hải Yến nhân ngày Valentine 14/02">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Quicksand:wght@300;400;500;600;700&family=Great+Vibes&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💝</text></svg>">
+</head>
+
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loading-heart">
+            <svg viewBox="0 0 100 100">
+                <path
+                    d="M50 88 C25 65, 0 50, 0 30 C0 12, 15 0, 30 0 C40 0, 48 5, 50 15 C52 5, 60 0, 70 0 C85 0, 100 12, 100 30 C100 50, 75 65, 50 88Z"
+                    fill="url(#heartGradient)" />
+                <defs>
+                    <linearGradient id="heartGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" style="stop-color:#ff6b9d" />
+                        <stop offset="100%" style="stop-color:#c44569" />
+                    </linearGradient>
+                </defs>
+            </svg>
+        </div>
+        <p class="loading-text">Đang chuẩn bị điều bất ngờ...</p>
+    </div>
+
+    <!-- Particle Canvas -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Music Toggle -->
+    <button id="music-toggle" class="music-btn" title="Bật/Tắt nhạc">
+        <span class="music-icon">🎵</span>
+        <div class="music-bars">
+            <span></span><span></span><span></span><span></span>
+        </div>
+    </button>
+
+    <!-- Navigation Dots -->
+    <nav id="nav-dots">
+        <a href="#hero" class="dot active" data-section="hero" title="Trang chủ"></a>
+        <a href="#love-letter" class="dot" data-section="love-letter" title="Thư bí mật"></a>
+        <a href="#wish" class="dot" data-section="wish" title="Lời chúc"></a>
+    </nav>
+
+    <!-- ======================== SECTION 1: HERO ======================== -->
+    <section id="hero" class="section hero-section">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span>💕</span> 14.02.2026 <span>💕</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="line line-1">Happy Valentine's Day</span>
+                <span class="line line-2">
+                    <span class="name-highlight">Hải Yến</span>
+                </span>
+            </h1>
+            <p class="hero-subtitle">Một trang web nhỏ gửi đến cậu — người mà... à thôi, cậu cứ đọc tiếp đi ✨</p>
+            <div class="hero-cta">
+                <a href="#love-letter" class="btn-primary">
+                    <span>Mở lá thư bí mật</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M7 17l10-10M7 7h10v10" />
+                    </svg>
+                </a>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <span>Cuộn xuống</span>
+            </div>
+        </div>
+        <!-- Floating Hearts -->
+        <div class="floating-hearts" aria-hidden="true">
+            <span class="float-heart" style="--i:0">💗</span>
+            <span class="float-heart" style="--i:1">💖</span>
+            <span class="float-heart" style="--i:2">💝</span>
+            <span class="float-heart" style="--i:3">🌸</span>
+            <span class="float-heart" style="--i:4">💕</span>
+            <span class="float-heart" style="--i:5">✨</span>
+            <span class="float-heart" style="--i:6">💗</span>
+            <span class="float-heart" style="--i:7">🌹</span>
+            <span class="float-heart" style="--i:8">💖</span>
+            <span class="float-heart" style="--i:9">💝</span>
+        </div>
+    </section>
+
+    <!-- ======================== SECTION 2: LOVE LETTER ======================== -->
+    <section id="love-letter" class="section letter-section">
+        <div class="section-header">
+            <span class="section-icon">💌</span>
+            <h2 class="section-title">Lá Thư Bí Mật</h2>
+            <p class="section-desc">Có vài điều... không biết có nên nói không...</p>
+        </div>
+        <div class="letter-container">
+            <div class="envelope" id="envelope">
+                <div class="envelope-flap"></div>
+                <div class="envelope-body">
+                    <div class="envelope-heart">💝</div>
+                    <p class="envelope-text">Nhấn để mở</p>
+                </div>
+            </div>
+            <div class="letter-paper" id="letter-paper">
+                <div class="letter-decoration top-left">🌸</div>
+                <div class="letter-decoration top-right">🌸</div>
+                <div class="letter-content">
+                    <p class="letter-greeting">Gửi Hải Yến,</p>
+                    <p>Viết mấy dòng này mà tay run ghê luôn á 😅 Bình thường thì nói chuyện bình thường, nhưng mà hôm
+                        nay là Valentine nên... liều một phen vậy.</p>
+                    <p>Cậu biết không, dạo này có một người cứ hay nghĩ về cậu. Mỗi lần thấy cậu cười là tự nhiên vui cả
+                        ngày mà không hiểu tại sao. Lướt điện thoại thấy cậu online là muốn nhắn tin mà lại... không
+                        dám.
+                    </p>
+                    <p>Tớ không biết cậu có để ý không, nhưng mà — <strong>có ai đó rất thích cậu</strong>. Thích thiệt
+                        chứ không phải đùa đâu nha 🫣</p>
+                    <p>Chúc <em>Hải Yến</em> ngày Valentine vui vẻ nha! Hy vọng đọc xong cái này cậu đừng block tớ là
+                        được rồi 😂🕊️</p>
+                    <p class="letter-signature">Từ một người "bạn" 🙃,<br><span class="heart-sig">🤫</span></p>
+                </div>
+                <div class="letter-decoration bottom-left">🌸</div>
+                <div class="letter-decoration bottom-right">🌸</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== SECTION 5: FINAL WISH ======================== -->
+    <section id="wish" class="section wish-section">
+        <div class="wish-bg-hearts" aria-hidden="true"></div>
+        <div class="wish-content">
+            <div class="wish-rose">🌹</div>
+            <h2 class="wish-title">
+                <span class="wish-line">Hải Yến ơi,</span>
+                <span class="wish-line accent">Cậu có thấy gì không?</span>
+                <span class="wish-line">Có ai đó đang rất thích cậu đó 🫣</span>
+            </h2>
+            <div class="wish-message">
+                <p>Chúc cậu Valentine vui nha! Dù tụi mình đang là gì đi nữa thì...</p>
+                <p>Cứ biết là có một người lúc nào cũng muốn thấy cậu cười, muốn được nói chuyện với cậu, và... muốn
+                    nhiều
+                    hơn thế nữa. Hihi 🌙✨</p>
+            </div>
+            <div class="wish-hearts-animation">
+                <span>💗</span><span>💝</span><span>💖</span><span>💕</span><span>❤️</span>
+                <span>💗</span><span>💝</span><span>💖</span><span>💕</span><span>❤️</span>
+            </div>
+            <button id="surprise-btn" class="btn-surprise">
+                <span>🎁</span> Nhấn để nhận bất ngờ
+            </button>
+        </div>
+    </section>
+
+    <!-- Fireworks Canvas -->
+    <canvas id="fireworks-canvas"></canvas>
+
+    <!-- Surprise Modal -->
+    <div id="surprise-modal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close">✕</button>
+            <div class="modal-body">
+                <div class="big-heart-beat">💝</div>
+                <h2>Hải Yến ơi!</h2>
+                <p class="modal-message">Nếu có ai đó muốn tìm hiểu cậu thêm... cậu có cho phép không? 🥺👉👈</p>
+                <div class="modal-buttons">
+                    <button class="btn-yes" id="btn-yes">Cho phép! 💕</button>
+                    <button class="btn-no" id="btn-no">Hmm... ai vậy ta? 🤔</button>
+                </div>
+                <div class="modal-result" id="modal-result"></div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>Made with <span class="footer-heart">❤️</span> for <strong>Hải Yến</strong></p>
+        <p class="footer-date">Valentine's Day 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
